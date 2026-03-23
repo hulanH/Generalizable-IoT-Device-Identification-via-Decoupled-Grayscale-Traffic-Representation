@@ -1,0 +1,48 @@
+Classification Report
+============================================================
+                                 precision    recall  f1-score   support
+
+            AMCREST WiFi Camera     0.9967    1.0000    0.9983       300
+        Amazon Alexa Echo Dot 1     1.0000    0.9967    0.9983       300
+        Amazon Alexa Echo Dot 2     0.9967    1.0000    0.9983       300
+         Amazon Alexa Echo Spot     1.0000    1.0000    1.0000       300
+       Amazon Alexa Echo Studio     1.0000    1.0000    1.0000       300
+                    Amazon Plug     1.0000    1.0000    1.0000        46
+              Arlo Base Station     1.0000    1.0000    1.0000       300
+                  Arlo Q Camera     1.0000    0.9939    0.9970       165
+             Atomi Coffee Maker     1.0000    0.9905    0.9952       105
+        Borun_Sichuan-AI Camera     1.0000    1.0000    1.0000       300
+   D-Link DCHS-161 Water Sensor     1.0000    1.0000    1.0000         8
+ DCS8000LHA1 D-Link Mini Camera     0.9091    0.9091    0.9091        11
+                Eufy HomeBase 2     0.9967    0.9933    0.9950       300
+          Globe Lamp ESP_B1680C     1.0000    0.7500    0.8571         4
+               Google Nest Mini     0.9901    0.9967    0.9934       300
+         Gosund ESP_032979 Plug     1.0000    1.0000    1.0000         5
+       Gosund ESP_039AAF Socket     0.7500    0.7500    0.7500         4
+         Gosund ESP_0C3994 Plug     0.8333    1.0000    0.9091         5
+       Gosund ESP_10098F Socket     1.0000    1.0000    1.0000         4
+         Gosund ESP_10ACD8 Plug     0.8000    0.8000    0.8000         5
+         Gosund ESP_147FF9 Plug     1.0000    0.8000    0.8889         5
+      Gosund ESP_1ACEE1  Socket     1.0000    1.0000    1.0000         5
+   HeimVision Smart WiFi Camera     0.9286    0.9286    0.9286        14
+HeimVision SmartLife Radio_Lamp     1.0000    0.9884    0.9942        86
+                Home Eye Camera     1.0000    0.9967    0.9983       300
+                    LG Smart TV     0.9091    0.9091    0.9091        11
+                  Luohe Cam Dog     1.0000    1.0000    1.0000       300
+             Nest Indoor Camera     0.9167    0.9167    0.9167        24
+                 Netatmo Camera     0.9934    1.0000    0.9967       300
+        Netatmo Weather Station     1.0000    1.0000    1.0000         3
+             Philips Hue Bridge     1.0000    1.0000    1.0000       300
+      Ring Base Station AC_1236     1.0000    0.9882    0.9941       170
+           SIMCAM 1S (AMPAKTec)     0.9834    1.0000    0.9916       178
+                    Smart Board     1.0000    0.9787    0.9892       141
+              Sonos One Speaker     1.0000    1.0000    1.0000       300
+                  Teckin Plug 1     0.9286    0.9455    0.9369       110
+                  Teckin Plug 2     1.0000    1.0000    1.0000       101
+                  Yutron Plug 1     0.9905    1.0000    0.9952       104
+                  Yutron Plug 2     0.9406    0.9406    0.9406       101
+                  iRobot Roomba     1.0000    1.0000    1.0000        92
+
+                       accuracy                         0.9940      5707
+                      macro avg     0.9716    0.9643    0.9670      5707
+                   weighted avg     0.9941    0.9940    0.9940      5707

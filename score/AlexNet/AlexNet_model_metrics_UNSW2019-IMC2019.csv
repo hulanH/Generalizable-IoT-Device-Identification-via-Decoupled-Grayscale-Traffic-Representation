@@ -1,0 +1,5 @@
+﻿Model,Accuracy,Precision,Recall,F1 Score
+KNN,0.8558,0.8111,0.7812,0.7925
+SVM,0.6569,0.6073,0.5008,0.5069
+DecisionTree,0.408,0.4492,0.3038,0.3054
+RandomForest,0.7278,0.6782,0.6097,0.6252
